@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hagane Lift</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #181c27;
+      --blue: #4f7ef7;
+      --blue-dim: #2a4a9f;
+      --text: #e8eaf6;
+      --muted: #8a8fa8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 80px 24px 56px;
+      text-align: center;
+    }
+
+    .kanji {
+      font-size: 88px;
+      line-height: 1;
+      background: linear-gradient(180deg, #c8dcff 0%, #ffffff 45%, #8aaee8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 0 24px rgba(79, 126, 247, 0.6)) drop-shadow(0 0 8px rgba(79, 126, 247, 0.9));
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    .tagline {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 380px;
+      line-height: 1.6;
+      margin-bottom: 36px;
+    }
+
+    .app-store-btn {
+      display: inline-block;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      transition: background 0.15s;
+    }
+
+    .app-store-btn:hover {
+      background: #6b93fa;
+    }
+
+    /* ── Features ── */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      width: 100%;
+      max-width: 860px;
+      padding: 0 24px 72px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(79, 126, 247, 0.12);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ── Support ── */
+    .support {
+      width: 100%;
+      max-width: 860px;
+      padding: 0 24px 80px;
+    }
+
+    .support-box {
+      background: var(--surface);
+      border: 1px solid rgba(79, 126, 247, 0.12);
+      border-radius: 16px;
+      padding: 36px;
+      text-align: center;
+    }
+
+    .support-box h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .support-box p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .email-link {
+      display: inline-block;
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      border: 1px solid var(--blue-dim);
+      padding: 12px 28px;
+      border-radius: 10px;
+      transition: background 0.15s;
+    }
+
+    .email-link:hover {
+      background: rgba(79, 126, 247, 0.1);
+    }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: auto;
+      padding: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <div class="kanji">鋼</div>
+    <h1>Hagane Lift</h1>
+    <p class="tagline">A workout tracker built for people who show up. Log lifts, chase PRs, own your progress.</p>
+    <a class="app-store-btn" href="#" title="Coming soon">Download on the App Store</a>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <div class="card-icon">🏋️</div>
+      <h3>Workout Logging</h3>
+      <p>Log sets with weight and reps or duration. Swipe to delete with undo. Rest timer built in.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏆</div>
+      <h3>Personal Records</h3>
+      <p>Automatically detects every PR across your full history. Every new record gets a trophy.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📋</div>
+      <h3>Templates</h3>
+      <p>Start fast with Push, Pull, Leg, Upper Body, and Full Body templates — or build your own.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📈</div>
+      <h3>Progress Charts</h3>
+      <p>Per-exercise history charts, activity heatmap, workout streaks, and PR counts over time.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚖️</div>
+      <h3>Body Measurements</h3>
+      <p>Track bodyweight, body fat, and tape measurements. Watch the trends move week over week.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔒</div>
+      <h3>Offline & Private</h3>
+      <p>No account. No subscription. All data stays on your device. Export to JSON any time.</p>
+    </div>
+  </section>
+
+  <section class="support">
+    <div class="support-box">
+      <h2>Support</h2>
+      <p>Have a question, found a bug, or want to suggest a feature?<br>Send us an email and we'll get back to you.</p>
+      <a class="email-link" href="mailto:castironapps@gmail.com">castironapps@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Cast Iron Apps &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+
+</body>
+
+</html>
