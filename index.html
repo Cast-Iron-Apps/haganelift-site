@@ -68,6 +68,13 @@
       margin-bottom: 36px;
     }
 
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
     .app-store-btn {
       display: inline-block;
       background: var(--blue);
@@ -83,6 +90,32 @@
 
     .app-store-btn:hover {
       background: #6b93fa;
+    }
+
+    .play-store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--muted);
+      padding: 14px 32px;
+      border: 1px solid var(--blue-dim);
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      cursor: not-allowed;
+    }
+
+    .play-store-btn .badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--blue);
+      background: rgba(79, 126, 247, 0.12);
+      padding: 3px 8px;
+      border-radius: 999px;
     }
 
     /* ── Features ── */
@@ -189,7 +222,10 @@
     <div class="kanji">鋼</div>
     <h1>Hagane Lift</h1>
     <p class="tagline">A workout tracker built for people who show up. Log lifts, chase PRs, own your progress.</p>
-    <a class="app-store-btn" href="https://apps.apple.com/us/app/hagane-lift/id6763570855">Download on the App Store</a>
+    <div class="store-buttons">
+      <a class="app-store-btn" href="https://apps.apple.com/us/app/hagane-lift/id6763570855">Download on the App Store</a>
+      <span class="play-store-btn" aria-disabled="true">Get it on Google Play <span class="badge">Coming soon</span></span>
+    </div>
   </section>
 
   <section class="features">
